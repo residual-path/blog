@@ -3,7 +3,7 @@
 
   <div class="wrapper">
     <div class="footer-bar">
-      <span class="footer-title p-name">{{ site.title | escape }}</span>
+      <span class="footer-title">&copy; {{ site.time | date: "%Y" }} {{ site.github_username | escape }}</span>
       <ul class="footer-links">
         {%- if site.github_username -%}
           <li>

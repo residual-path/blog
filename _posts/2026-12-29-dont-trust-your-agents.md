@@ -1,5 +1,6 @@
 ---
 layout: post
+tags: ["AI", "Agent Behavior"]
 title: "Don’t Trust Your Agents"
 excerpt: "<p>Apparently, “never read the comments” is advice best reserved for YouTube.</p>"
 ---
