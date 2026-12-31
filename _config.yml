@@ -1,0 +1,10 @@
+title: residual-path
+url: https://residual-path.github.io
+baseurl: /blog
+theme: minima
+show_excerpts: true
+timezone: America/New_York
+github_username: residual-path
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
